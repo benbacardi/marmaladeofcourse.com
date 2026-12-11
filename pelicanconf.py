@@ -9,6 +9,7 @@ TIMEZONE = "Europe/London"
 DEFAULT_LANG = "en"
 
 FEED_ATOM = "feed.xml"
+TAG_FEED_ATOM = "feeds/tag/{slug}.atom.xml"
 
 DEFAULT_PAGINATION = 10
 
